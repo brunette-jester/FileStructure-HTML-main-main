@@ -1,0 +1,79 @@
+body {
+    background-color: rgb(9, 72, 145);
+    color: rgb(253, 253, 253);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+
+}
+header {
+    background-color: rgb(32, 202, 194);
+    background-image: url(images/on\ sale\ thing.jpg);
+    background-size: 100%;
+    background-position: center;
+    color: rgb(195, 36, 22);
+    height: 300px;
+    padding: 20px;
+    text-align: center;
+}
+ul {
+		margin: 0;
+		padding: 0;
+		list-style-type: none;
+	}
+li {
+		display: inline-block;
+		margin-right: 20px;
+	}
+nav {
+    left: 50%;
+    text-align: center;
+     }
+a { position: relative;
+    color: rgb(64, 158, 213);
+    margin: 20px;
+    padding: 10px;
+    font-size: 22px;
+    text-decoration: none; 
+}
+a:hover {
+        text-decoration: underline;
+}
+h1 {
+    color:rgb(210, 74, 25);
+    font-size:100px;
+    margin: 20px;
+    padding: 50px;
+}
+button {
+    background-color: rgb(200, 44, 16);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 50px;
+    flex-direction: row;
+    -ms-flex-align: center;
+}
+.productos {
+		background-color: rgb(47, 8, 119);
+		color: rgb(255, 255, 255);
+		padding: 20px;
+		display: flex;
+		flex-direction: row;
+	}
+.productos figure {
+        margin: auto;
+        width: 200px;
+        text-align: center;
+        border:  1px solid rgba(185, 18, 166, 0.779);
+        box-shadow: rgba(185, 18, 166, 0.779) 0 0 10px;
+    }
+.productos figure img {
+      width: 200px;
+     left: 300px;
+     border-radius: 10px;
+    }
+footer {
+    background-color: aliceblue;
+    color: darkcyan;
+    padding: 40px;
+}

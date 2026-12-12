@@ -1,0 +1,78 @@
+body {
+		background-color: rgb(67, 189, 183);
+		color: rgb(253, 253, 253);
+		font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+		margin: 0px;
+		padding: 0px;
+	}
+header {
+		background-color: rgb(97, 156, 205);
+        background-image: url(images/Trainer\ helping\ old\ man.jpg);
+        background-size: 100%;
+        background-position: center;
+		background-blend-mode: multiply;
+		color: aliceblue;
+		 height: 300px;
+         padding: 20px;
+        text-align: center;
+	}
+h1 { 
+        color:rgb(255, 255, 255);
+		font-size:50px;
+		margin: 20px;
+	}
+h2 {
+       color:rgb(255, 255, 255);
+		font-size:50px;
+		margin: 20px;
+}
+.clases-disponibles {
+		background-color: rgb(122, 183, 186);
+		color: rgb(244, 242, 242);
+		padding: 20px;
+		display: flex;
+		flex-direction: row;
+	}
+    .clases-disponibles figure {
+        margin: auto;
+        width: 200px;
+        text-align: center;
+        border:  1px solid rgba(144, 223, 244, 0.779);
+        box-shadow: rgb(161, 210, 203) 0 0 10px;
+    }
+    .clases-disponibles figure img {
+      width: 200px;
+     left: 300px;
+     border-radius: 10px;
+    }
+div {
+		background-color: pink;
+		width: 100px;
+		margin: auto;
+	}
+ul {
+		margin: 0;
+		padding: 0;
+		list-style-type: none;
+	}
+li {
+		display: inline-block;
+		margin-right: 20px;
+	}
+nav {
+    left: 50%;
+    text-align: center;
+     }
+a { position: relative;
+    color: rgb(227, 243, 255);
+    margin: 20px;
+    padding: 10px;
+    font-size: 22px;
+    text-decoration: none; 
+}
+a:hover {
+        text-decoration: underline;
+    }
+footer {
+    font-size: 20px;
+}
